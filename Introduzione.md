@@ -1,4 +1,4 @@
-### ARCore è una piattaforma di Google per implementare esperienze di Realtà Aumentata. Usando differenti API, ArCore permette al tuo dispositivo di percepire l'ambiente esterno, comprendere l mondo e interagire con le informazioni contenute in esse. Alcune API sono disponibili per Android e iOS per permettere esperienze di realtà aumentata condivise. 
+ARCore è una piattaforma di Google per implementare esperienze di Realtà Aumentata. Usando differenti API, ArCore permette al tuo dispositivo di percepire l'ambiente esterno, comprendere l mondo e interagire con le informazioni contenute in esse. Alcune API sono disponibili per Android e iOS per permettere esperienze di realtà aumentata condivise. 
 
 ARCore usa tre possibilità di integrare il contenuto virtuale con il mondo reale visto dalla telecamera del dispositivo:
 
